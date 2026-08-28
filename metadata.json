@@ -1,0 +1,6 @@
+{
+  "name": "Reserva Imperial - Venda de Terrenos & Captação de Clientes",
+  "description": "Página de vendas de terrenos de alto padrão com simulador financeiro, mapa interativo de lotes e cadastro de clientes interessados integrado ao Supabase.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
